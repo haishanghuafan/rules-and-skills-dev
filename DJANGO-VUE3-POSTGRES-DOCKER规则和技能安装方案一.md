@@ -157,30 +157,6 @@ cp -r ui-ux-pro-max-skill/* ~/.openclaw/skills/ 2>/dev/null
 
 ---
 
-### 6. antigravity-awesome-skills ⭐⭐⭐⭐⭐
-
-**仓库**: https://github.com/sickn33/antigravity-awesome-skills
-
-**功能**: 1273+ 可安装技能库
-
-**推荐技能**:
-| 技能 | 用途 |
-|------|------|
-| `@brainstorming` | 项目规划 |
-| `@architecture` | 系统设计 |
-| `@api-design-principles` | REST API 设计 |
-| `@test-driven-development` | TDD 开发 |
-| `@security-auditor` | 安全审查 |
-| `@docker-expert` | Docker 配置 |
-| `@nginx-config` | Nginx 配置 |
-
-**安装**:
-```bash
-npx antigravity-awesome-skills --path ~/.openclaw/skills
-```
-
----
-
 ### 7. obra/superpowers ⭐⭐⭐⭐⭐
 
 **仓库**: https://github.com/obra/superpowers
